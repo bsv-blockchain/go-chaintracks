@@ -13,15 +13,15 @@ replace k8s.io/kube-openapi => k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9
 
 require (
 	github.com/bsv-blockchain/go-chaincfg v1.7.1
-	github.com/bsv-blockchain/go-p2p-message-bus v0.3.4
-	github.com/bsv-blockchain/go-sdk v1.7.9
+	github.com/bsv-blockchain/go-p2p-message-bus v0.3.5
+	github.com/bsv-blockchain/go-sdk v1.7.11
 	github.com/bsv-blockchain/go-teranode-p2p-client v0.3.5
 	github.com/bsv-blockchain/teranode v0.16.1
 	github.com/gofiber/fiber/v2 v2.52.16
 	github.com/joho/godotenv v1.6.0-pre.2 // replaced with v1.5.1: v1.6.0-pre.2 has known issues
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/valyala/fasthttp v1.80.0
+	github.com/valyala/fasthttp v1.81.0
 )
 
 require (
