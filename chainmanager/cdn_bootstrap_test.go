@@ -87,7 +87,7 @@ func TestCDNBootstrapperFetchMetadata(t *testing.T) {
 				return httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 					assert.Equal(t, "/mainNetBlockHeaders.json", r.URL.Path)
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(validMetadata)
+					assert.NoError(t, json.NewEncoder(w).Encode(validMetadata))
 				}))
 			},
 			expectedMeta:  &validMetadata,
@@ -100,7 +100,7 @@ func TestCDNBootstrapperFetchMetadata(t *testing.T) {
 				return httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 					assert.Equal(t, "/testNetBlockHeaders.json", r.URL.Path)
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(validMetadata)
+					assert.NoError(t, json.NewEncoder(w).Encode(validMetadata))
 				}))
 			},
 			expectedMeta:  &validMetadata,
@@ -413,7 +413,7 @@ func TestCDNBootstrapperBootstrapIntegration(t *testing.T) {
 					switch r.URL.Path {
 					case "/mainNetBlockHeaders.json":
 						w.Header().Set("Content-Type", "application/json")
-						_ = json.NewEncoder(w).Encode(metadata)
+						assert.NoError(t, json.NewEncoder(w).Encode(metadata))
 					case "/mainNet_0.headers":
 						_, _ = w.Write(validHeader)
 					default:
@@ -439,7 +439,7 @@ func TestCDNBootstrapperBootstrapIntegration(t *testing.T) {
 					switch r.URL.Path {
 					case "/mainNetBlockHeaders.json":
 						w.Header().Set("Content-Type", "application/json")
-						_ = json.NewEncoder(w).Encode(metadata)
+						assert.NoError(t, json.NewEncoder(w).Encode(metadata))
 					case "/mainNet_0.headers":
 						w.WriteHeader(http.StatusNotFound)
 					default:
@@ -509,7 +509,7 @@ func TestCDNBootstrapperContextCancellation(t *testing.T) {
 		switch r.URL.Path {
 		case "/mainNetBlockHeaders.json":
 			w.Header().Set("Content-Type", "application/json")
-			_ = json.NewEncoder(w).Encode(metadata)
+			assert.NoError(t, json.NewEncoder(w).Encode(metadata))
 		case "/mainNet_0.headers":
 			_, _ = w.Write(validHeader)
 		default:
