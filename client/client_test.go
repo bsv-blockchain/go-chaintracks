@@ -122,7 +122,7 @@ func TestClientGetTip(t *testing.T) {
 				Hash:   expectedHash,
 			}
 			w.Header().Set("Content-Type", "application/json")
-			_ = json.NewEncoder(w).Encode(resp)
+			assert.NoError(t, json.NewEncoder(w).Encode(resp))
 		}))
 		defer server.Close()
 
@@ -190,7 +190,7 @@ func TestClientGetHeaderByHeight(t *testing.T) {
 						"hash":   "0101010101010101010101010101010101010101010101010101010101010101",
 					}
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(response)
+					assert.NoError(t, json.NewEncoder(w).Encode(response))
 				}))
 			},
 			expectedHash:  chainhash.Hash{1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1},
@@ -261,7 +261,7 @@ func TestClientGetHeaderByHash(t *testing.T) {
 						"hash":   "0101010101010101010101010101010101010101010101010101010101010101",
 					}
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(response)
+					assert.NoError(t, json.NewEncoder(w).Encode(response))
 				}))
 			},
 			expectedHeight: 100,
@@ -317,7 +317,7 @@ func TestClientGetNetwork(t *testing.T) {
 						"network": "main",
 					}
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(response)
+					assert.NoError(t, json.NewEncoder(w).Encode(response))
 				}))
 			},
 			expectedNetwork: "main",
@@ -331,7 +331,7 @@ func TestClientGetNetwork(t *testing.T) {
 						"network": "test",
 					}
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(response)
+					assert.NoError(t, json.NewEncoder(w).Encode(response))
 				}))
 			},
 			expectedNetwork: "test",
@@ -416,7 +416,7 @@ func TestClientIsValidRootForHeight(t *testing.T) {
 						"merkleRoot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
 					}
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(response)
+					assert.NoError(t, json.NewEncoder(w).Encode(response))
 				}))
 			},
 			root:          &validRoot,
@@ -434,7 +434,7 @@ func TestClientIsValidRootForHeight(t *testing.T) {
 						"merkleRoot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
 					}
 					w.Header().Set("Content-Type", "application/json")
-					_ = json.NewEncoder(w).Encode(response)
+					assert.NoError(t, json.NewEncoder(w).Encode(response))
 				}))
 			},
 			root:          &invalidRoot,
@@ -492,7 +492,8 @@ func TestClientSubscribeReorg(t *testing.T) {
 			NewTip:         &chaintracks.BlockHeader{Height: 102},
 		}
 
-		data, _ := json.Marshal(reorgEvent)
+		data, marshalErr := json.Marshal(reorgEvent)
+		assert.NoError(t, marshalErr)
 		_, err := fmt.Fprintf(w, "data: %s\n\n", data)
 		assert.NoError(t, err)
 		w.(http.Flusher).Flush()

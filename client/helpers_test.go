@@ -101,7 +101,7 @@ func newStreamServer(t *testing.T, script ...connBehavior) *streamServer {
 	mux.HandleFunc("/v2/reorg/stream", stream)
 	mux.HandleFunc("/v2/tip", func(w http.ResponseWriter, _ *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
-		_ = json.NewEncoder(w).Encode(tipAt(restTipHeight))
+		assert.NoError(t, json.NewEncoder(w).Encode(tipAt(restTipHeight)))
 	})
 
 	s.Server = httptest.NewServer(mux)
