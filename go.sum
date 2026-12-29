@@ -66,8 +66,8 @@ github.com/bsv-blockchain/go-chaincfg v1.7.3 h1:VfS0DKrWgp8tW8Sgyrd3NCGGvfmlJXte
 github.com/bsv-blockchain/go-chaincfg v1.7.3/go.mod h1:WZVEMGGrqGQOV1jolZKR7BH/hs7ntjsgGOxeNDTBWCQ=
 github.com/bsv-blockchain/go-lockfree-queue v1.2.1 h1:IvBKL7S2yAzUnCHgo9LAscch3sDJBy3DXwU5BeMR5mY=
 github.com/bsv-blockchain/go-lockfree-queue v1.2.1/go.mod h1:2YHriBsuCUl3wZ0XEIOCg11KzKvtLv9Pa1IS49l8L9E=
-github.com/bsv-blockchain/go-p2p-message-bus v0.4.0 h1:NtxLVk2LmBpuU6z0lqjnQLxxcKSfyixMrQUp7VllPPA=
-github.com/bsv-blockchain/go-p2p-message-bus v0.4.0/go.mod h1:0VcEolmbkAtR19L2YRJnUVNRXQbkir8kTvtICvb8zZs=
+github.com/bsv-blockchain/go-p2p-message-bus v0.4.1 h1:WLJRIKkF2OU7Q8Xr/XVxz3sYLlqt6/h1hXyUPN+TU70=
+github.com/bsv-blockchain/go-p2p-message-bus v0.4.1/go.mod h1:vZ7TvhDxQ0N8UfgYWg11M8xCk8w7ngOg9J+xi6shUIo=
 github.com/bsv-blockchain/go-safe-conversion v1.2.1 h1:VOdgpqpY2hYWoUOKO88QB68srolJYvplEjK9fZWZ6wE=
 github.com/bsv-blockchain/go-safe-conversion v1.2.1/go.mod h1:zIf0uvTKGfwWfICEcTAj7k4RtA/6WyfQ1BcNpl2NFNI=
 github.com/bsv-blockchain/go-sdk v1.7.14 h1:i6h4ckkwOH4Oeli/ss7P1iLJnME2cNUjq9lzsU+PeJo=
@@ -257,8 +257,8 @@ github.com/json-iterator/go v1.1.12/go.mod h1:e30LSqwooZae/UwlEbR2852Gd8hjQvJoHm
 github.com/jtolds/gls v4.20.0+incompatible h1:xdiiI2gbIgH/gLH7ADydsJ1uDOEzR8yvV7C0MuV77Wo=
 github.com/jtolds/gls v4.20.0+incompatible/go.mod h1:QJZ7F/aHp+rZTRtaJ1ow/lLfFfVYBRgL+9YlvaHOwJU=
 github.com/kisielk/sqlstruct v0.0.0-20201105191214-5f3e10d3ab46/go.mod h1:yyMNCyc/Ib3bDTKd379tNMpB/7/H5TjM2Y9QJ5THLbE=
-github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=
-github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/klauspost/compress v1.21.0 h1:sGk6j2IOVftytfzKQhHFlCqk29knNsn5S4tp4k0vNGw=
+github.com/klauspost/compress v1.21.0/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/klauspost/cpuid/v2 v2.4.2 h1:xRw7IZEsAgVCp6trS/DgWbTAqpixhmywgVgBjYGg1bQ=
 github.com/klauspost/cpuid/v2 v2.4.2/go.mod h1:19jmZ9mjzoF//ddRSUsv0zfBTJWh3QJh9FNxZTMrGxU=
 github.com/koron/go-ssdp v0.9.2 h1:s7YOSyV2Sch54U4+JGtiT+qgyUUKqbHbelgAV5PBCu0=
@@ -532,8 +532,8 @@ github.com/twmb/franz-go/pkg/kmsg v1.15.1 h1:3sj7ekbH33t73nsBcHS0wtp/PyMIViHLNIt
 github.com/twmb/franz-go/pkg/kmsg v1.15.1/go.mod h1:sGkGxKexpRLBThFHJLjjywcyfkK09qB/g+X+wFWZQ/A=
 github.com/valyala/bytebufferpool v1.0.0 h1:GqA5TC/0021Y/b9FG4Oi9Mr3q7XYx6KllzawFIhcdPw=
 github.com/valyala/bytebufferpool v1.0.0/go.mod h1:6bBcMArwyJ5K/AmCkWv1jt77kVWyCJ6HpOuEn7z0Csc=
-github.com/valyala/fasthttp v1.83.0 h1:ItCR+a6Ul1dmWRHUGK5qMREcYcndRc8lRZTy6ygwGug=
-github.com/valyala/fasthttp v1.83.0/go.mod h1:cETsIctHKkn3rHp09ALVAfIVRzwtygQG2PetssxPwOw=
+github.com/valyala/fasthttp v1.84.0 h1:+GAQnGlmI7E00qoE9H71dEPC2OZxjz7LLxCQPIxCeBo=
+github.com/valyala/fasthttp v1.84.0/go.mod h1:447gLsZvQhIKIZef6gCivezjC4aQg8z0K2g4DeZLYqc=
 github.com/valyala/fasttemplate v1.2.2 h1:lxLXG0uE3Qnshl9QyaK6XJxMXlQZELvChBOCmQD0Loo=
 github.com/valyala/fasttemplate v1.2.2/go.mod h1:KHLXt3tVN2HBp8eijSv/kGJopbvo7S+qRAEEKiv+SiQ=
 github.com/vmihailenco/msgpack/v5 v5.4.1 h1:cQriyiUvjTwOHg8QZaPihLWeRAAVoCpE00IUPn0Bjt8=
