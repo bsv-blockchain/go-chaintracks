@@ -13,7 +13,7 @@ replace k8s.io/kube-openapi => k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9
 
 require (
 	github.com/bsv-blockchain/go-chaincfg v1.7.3
-	github.com/bsv-blockchain/go-p2p-message-bus v0.4.0
+	github.com/bsv-blockchain/go-p2p-message-bus v0.4.1
 	github.com/bsv-blockchain/go-sdk v1.7.14
 	github.com/bsv-blockchain/go-teranode-p2p-client v0.3.8
 	github.com/bsv-blockchain/teranode v0.16.1
@@ -21,7 +21,7 @@ require (
 	github.com/joho/godotenv v1.6.0-pre.2 // replaced with v1.5.1: v1.6.0-pre.2 has known issues
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/valyala/fasthttp v1.83.0
+	github.com/valyala/fasthttp v1.84.0
 )
 
 require (
@@ -114,7 +114,7 @@ require (
 	github.com/jbenet/go-temp-err-catcher v0.1.0 // indirect
 	github.com/jellydator/ttlcache/v3 v3.4.1 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
-	github.com/klauspost/compress v1.20.5 // indirect
+	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
 	github.com/koron/go-ssdp v0.9.2 // indirect
 	github.com/labstack/echo/v4 v4.16.6 // indirect
